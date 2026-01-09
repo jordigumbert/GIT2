@@ -8,3 +8,4 @@ int main() {
     std::cin.get();
     return 0;
 }
+/* falla xk no troba les headers */ 

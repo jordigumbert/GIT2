@@ -1,3 +1,3 @@
 print("holamundo")
 
-print("jajajajajajajajaja segona opcio")
+print("meh meh meh")
